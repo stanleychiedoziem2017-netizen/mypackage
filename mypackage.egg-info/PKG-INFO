@@ -1,0 +1,15 @@
+Metadata-Version: 2.1
+Name: mypackage
+Version: 0.1.0
+Summary: My DataScience sample Python package
+Home-page: https://github.com/stanleychiedoziem2017-netizen/mypackage
+Author: Stanley Chiedoziem
+Author-email: stanleycfiedoziem2017@gmail.com
+License: MIT
+Requires-Dist: numpy
+
+# mypackage
+This is my first experience learning how to publish my own python package
+
+# How to install
+...
